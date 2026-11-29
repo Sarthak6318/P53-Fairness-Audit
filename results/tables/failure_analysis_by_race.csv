@@ -1,0 +1,6 @@
+Race,Samples,Detector failures,FairFace primary errors,FairFace secondary errors,DeepFace primary errors,DeepFace secondary errors
+Asian,1154,3,29,34,186,333
+Black,1154,1,30,27,349,417
+Indian,1154,3,25,26,250,369
+Others,1154,0,39,37,127,260
+White,1154,3,29,36,171,299

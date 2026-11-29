@@ -1,0 +1,11 @@
+Race,Gender,Samples,Detected,Failures,Coverage
+Asian,Female,577,575,2,0.9965337954939342
+Asian,Male,577,576,1,0.9982668977469671
+Black,Female,577,576,1,0.9982668977469671
+Black,Male,577,577,0,1.0
+Indian,Female,577,575,2,0.9965337954939342
+Indian,Male,577,576,1,0.9982668977469671
+Others,Female,577,577,0,1.0
+Others,Male,577,577,0,1.0
+White,Female,577,577,0,1.0
+White,Male,577,574,3,0.9948006932409013

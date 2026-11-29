@@ -1,0 +1,3 @@
+Model,Both correct,Primary only correct,Secondary only correct,Both incorrect,P-value
+fairface,5564,54,36,116,0.07254953219246177
+deepface,4014,673,68,1015,4.5653105590166216e-126

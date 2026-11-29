@@ -1,0 +1,3 @@
+Model,Primary accuracy,Secondary conditional accuracy,Secondary end-to-end accuracy,Accuracy change (percentage points),Secondary detection failures
+fairface,0.9736568457538994,0.9722222222222222,0.9705372616984402,-0.31195840554592014,10
+deepface,0.8123050259965338,0.7086805555555555,0.7074523396880416,-10.48526863084922,10

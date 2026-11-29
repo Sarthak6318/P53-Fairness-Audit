@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+data/processed/
+models/
+results/logs/*
+!results/logs/.gitkeep
+results/figures/*
+!results/figures/.gitkeep
+results/tables/*
+!results/tables/.gitkeep
+.ipynb_checkpoints/

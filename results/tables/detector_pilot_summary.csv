@@ -1,0 +1,13 @@
+model,group,n,failure_rate
+fairface_dlib_cnn,OVERALL,300,0.0033333333333333335
+fairface_dlib_cnn,Asian,60,0.0
+fairface_dlib_cnn,Black,60,0.0
+fairface_dlib_cnn,Indian,60,0.0
+fairface_dlib_cnn,Others,60,0.0
+fairface_dlib_cnn,White,60,0.016666666666666666
+deepface_opencv,OVERALL,300,0.5833333333333334
+deepface_opencv,Asian,60,0.55
+deepface_opencv,Black,60,0.7166666666666667
+deepface_opencv,Indian,60,0.6
+deepface_opencv,Others,60,0.5166666666666667
+deepface_opencv,White,60,0.5333333333333333

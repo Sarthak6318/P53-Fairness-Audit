@@ -1,0 +1,1 @@
+seed=42\nsample_size=300\ntrigger=True\ndecision=ADD_FULL_PIPELINE_SECONDARY_ANALYSIS\noverall_threshold=0.02\ngroup_threshold=0.05\n

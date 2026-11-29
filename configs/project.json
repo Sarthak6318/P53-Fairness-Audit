@@ -1,0 +1,22 @@
+{
+    "seed": 42,
+    "adult_age_min": 18,
+    "positive_label": "Female",
+    "gender_codes": {
+        "0": "Male",
+        "1": "Female"
+    },
+    "race_codes": {
+        "0": "White",
+        "1": "Black",
+        "2": "Asian",
+        "3": "Indian",
+        "4": "Others"
+    },
+    "max_per_cell": 0,
+    "detector_pilot_default": 300,
+    "detector_overall_threshold": 0.02,
+    "detector_group_threshold": 0.05,
+    "bootstrap_iterations": 2000,
+    "fairface_checkpoint": "models/fairface_alldata_20191111.pt"
+}
